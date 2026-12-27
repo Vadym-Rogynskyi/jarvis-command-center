@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#050a12"><title>J.A.R.V.I.S. • Personal command center</title><link rel="stylesheet" href="./theme.css"></head>
+<body>
+<header><button class="brand" data-go="Core" aria-label="Home"><svg viewBox="0 0 60 60" width="41" fill="none" stroke="currentColor"><circle cx="30" cy="30" r="27" stroke-dasharray="42 14" stroke-width="2"/><circle cx="30" cy="30" r="22"/><path d="M13 20H47L30 48Z M21 25H39L30 39Z" stroke-width="2.5"/></svg><b>JARVIS</b></button><nav></nav><div class="tele"><button id="weather" data-go="System">New York, NY</button><div><time id="clock"></time><small id="cal"></small></div></div></header>
+<main></main>
+<footer><button id="voice" title="Read daily briefing" aria-label="Read daily briefing"></button><form id="cmd"><span>›</span><input aria-label="Command" placeholder="Enter a command or type help" autocomplete="off" id="ask"><kbd>/</kbd><button type="button" id="mic" aria-label="Speak a command" title="Voice input"></button></form><button id="help" title="Commands" aria-label="Commands">?</button></footer>
+<dialog><div class="row"><h2 id="dialogTitle"></h2><button class="tool" id="close" aria-label="Close">✕</button></div><section></section></dialog><div id="toast" role="status"></div>
+<div id="boot"><div class="bootgrid"><div id="check"></div><div class="engine"></div><div><h1>J.A.R.V.I.S.</h1><small>PERSONAL COMMAND SYSTEM</small><h2 id="bootTime"></h2></div></div><button class="tool" id="skip">Skip startup</button></div>
+<script src="./history.js"></script><script src="./orb.js"></script><script src="./app.js"></script></body></html>
